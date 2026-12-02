@@ -112,8 +112,8 @@ Go to **Settings → Devices & Services → Entities**, filter for `marstek_venu
 
 This project is free and open-source. Tips:
 
-- ☕ **Ko-fi:** https://ko-fi.com/711it
-- 💸 **PayPal:** https://paypal.me/711IT
+- **Ko-fi:** https://ko-fi.com/711it
+- **PayPal:** https://paypal.me/711IT
 
 ---
 
