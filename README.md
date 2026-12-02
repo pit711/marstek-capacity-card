@@ -7,11 +7,11 @@
 
 A Lovelace custom card for **multi-cycle capacity testing and calibration** of the Marstek Venus E 3.0 battery storage system.
 
+Communicates directly via the [Marstek Venus Modbus plugin](https://github.com/ViperRNMC/marstek_venus_modbus) — no CORS issues, no extra server, runs inside Home Assistant.
+
 ## Disclaimer
 
 This project is not affiliated with, endorsed by, or associated with Marstek Energy Technology. Marstek and Venus are trademarks of their respective owners. Home Assistant is a trademark of Nabu Casa, Inc. This is an independent community project for interoperability purposes.
-
-Communicates directly via the [Marstek Venus Modbus plugin](https://github.com/ViperRNMC/marstek_venus_modbus) — **no CORS issues**, no extra server, works natively inside Home Assistant.
 
 ---
 
@@ -110,7 +110,7 @@ Go to **Settings → Devices & Services → Entities**, filter for `marstek_venu
 
 ## Support
 
-This project is free and open-source. If it's useful to you, a small tip keeps it going:
+This project is free and open-source. Tips:
 
 - ☕ **Ko-fi:** https://ko-fi.com/711it
 - 💸 **PayPal:** https://paypal.me/711IT
